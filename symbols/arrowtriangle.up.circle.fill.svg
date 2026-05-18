@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <mask id="sfsym-m0" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+      <rect x="0" y="0" width="32" height="32" fill="white"/>
+      <path fill="black" d="M11.2237 20.25 C10.5658 20.25 10.3026 19.4737 10.6447 18.8948 L15.2105 11.1579 C15.5526 10.6053 16.3421 10.5658 16.6842 11.1579 L21.2368 18.8948 C21.6052 19.5263 21.3158 20.25 20.671 20.25 Z"/>
+    </mask>
+  </defs>
+  <path data-layer="monochrome-0" fill="#000000" mask="url(#sfsym-m0)" d="M15.9474 29.4737 C23.3552 29.4737 29.3684 23.4474 29.3684 16.0526 C29.3684 8.6448 23.3552 2.6316 15.9474 2.6316 C8.5526 2.6316 2.5263 8.6448 2.5263 16.0526 C2.5263 23.4474 8.5526 29.4737 15.9474 29.4737 Z"/>
+</svg>
